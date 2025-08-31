@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenAI Logo Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>GenAI Logo Generator</h1>
+        <form id="logoForm">
+            <input type="text" id="prompt" placeholder="Enter logo description..." required>
+            <button type="submit">Generate Logo</button>
+        </form>
+        <div id="result">
+            <img id="logoImage" src="" alt="Generated Logo" style="display:none;" />
+            <a id="downloadBtn" href="#" download="logo.png" style="display:none;">Download Logo</a>
+        </div>
+        <div id="error" class="error"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

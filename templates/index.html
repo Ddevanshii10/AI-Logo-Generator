@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Startup Logo Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Startup Logo Generator</h1>
+        <form id="logoForm">
+            <input type="text" name="company" placeholder="Company Name" required>
+            <select name="industry" required>
+                {% for industry in industries %}
+                <option value="{{ industry }}">{{ industry }}</option>
+                {% endfor %}
+            </select>
+            <select name="style" required>
+                {% for style in styles %}
+                <option value="{{ style }}">{{ style }}</option>
+                {% endfor %}
+            </select>
+            <input type="text" name="color" placeholder="Color Palette (hex or name)" required>
+            <button type="submit">Generate Logos</button>
+        </form>
+        <div id="spinner" class="spinner" style="display:none;"></div>
+        <div id="gallery" class="gallery"></div>
+        <div id="error" class="error"></div>
+    </div>
+    <script src="/static/script.js"></script>
+</body>
+</html>
